@@ -1,1 +1,1 @@
-sdasdasdsadasd
+Welcome to HanbitGaram Wiki!
